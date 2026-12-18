@@ -519,6 +519,19 @@ html.gl-img .hero__media img { opacity: 0; }
   .nav__links { display: flex; }
 }
 
+/* ===== Disclaimer (deployed copy is a practice clone) ===== */
+.disclaimer {
+  position: fixed; left: 50%; bottom: 12px; z-index: 200;
+  transform: translateX(-50%);
+  max-width: calc(100% - 24px);
+  margin: 0; padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--ink); color: var(--white);
+  font: 500 11px/1.35 var(--sans); letter-spacing: 0.01em; text-align: center;
+  box-shadow: 0 4px 16px rgba(11, 15, 13, 0.18);
+}
+.disclaimer a { color: var(--lime); text-underline-offset: 2px; }
+
 @media (prefers-reduced-motion: reduce) {
   .ln__in, .hero__meta > *, .hero__badges li, .hero__lede, .hero .btn, .hero__stats > div,
   .hero__meta::after, .hero__stats::after, .nav {

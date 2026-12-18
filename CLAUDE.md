@@ -2,7 +2,9 @@
 
 ## Goal
 Pixel-close clone of https://doemedia.com/cymbiotika/ (DOE Media case study), built
-section by section. Learning / practice project — kept local, not deployed as the real site.
+section by section. Learning / practice project. The deployed copy (Vercel, from GitHub `manish-m27/animation`) must
+keep the "practice clone, not affiliated" banner (`.disclaimer`), the neutral `<title>` and `noindex` —
+never present it as the real site.
 
 ## Stack rules
 - Plain **HTML + CSS + vanilla JS** only. No frameworks, no build step, no npm.
