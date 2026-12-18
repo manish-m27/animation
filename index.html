@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cymbiotika Case Study: 49% Q4 Revenue Growth | DOE Media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Inter = original body font. Inter Tight = free stand-in for Neue Haas Display (commercial). -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..700;1,14..32,300..700&family=Inter+Tight:ital,wght@0,300;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== LOADER (photo cards fly in, last one grows into the hero) ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <p class="loader__cap"><span>DOE Media</span><span>( Case study )</span><span>Cymbiotika</span></p>
+    <p class="loader__title"><span class="lt lt--l"><span>DOE <em>×</em></span></span><span class="lt lt--r"><span>Cymbiotika</span></span></p>
+    <p class="loader__num"><span id="loaderNum">0</span></p>
+    <i class="loader__bar"><b id="loaderBar"></b></i>
+  </div>
+  <canvas class="gl" id="gl" aria-hidden="true"></canvas>
+  <div class="stack" id="stack" aria-hidden="true"
+       data-cards="assets/images/stack/s1.webp assets/images/stack/s2.webp assets/images/stack/s3.webp assets/images/stack/s4.webp assets/images/stack/s5.webp assets/images/stack/s6.webp assets/images/stack/s7.webp"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav is-top" id="nav">
+    <a class="nav__logo" href="#top" aria-label="DOE × Cymbiotika, back to top">DOE <i>×</i> Cymbiotika</a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#brand"><span>01</span>Brand</a>
+      <a href="#challenge"><span>02</span>Challenge</a>
+      <a href="#solution"><span>03</span>Solution</a>
+      <a href="#results"><span>04</span>Results</a>
+      <a href="#team"><span>05</span>Founders</a>
+      <a href="#next"><span>06</span>Next</a>
+    </nav>
+    <a class="btn btn--sm nav__cta" href="https://doemedia.com" target="_blank" rel="noopener"><span>Work with DOE</span><span class="sr-only"> (opens in a new tab)</span><i aria-hidden="true">↗</i></a>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <figure class="hero__media" id="heroMedia">
+        <picture>
+          <source media="(max-width: 600px)" srcset="assets/images/hero/phone-900.webp" data-focus="0.621,0" data-zoom="1.402" />
+          <source media="(max-width: 900px)" srcset="assets/images/hero/tablet.webp" data-focus="0.873,0" data-zoom="2.028" />
+          <source media="(min-aspect-ratio: 13/5)" srcset="assets/images/hero/d260.webp" data-focus="0.874,0" data-zoom="1.072" />
+          <source media="(min-aspect-ratio: 11/5)" srcset="assets/images/hero/d220.webp" data-focus="0.840,0" data-zoom="1.072" />
+          <source media="(min-aspect-ratio: 19/10)" srcset="assets/images/hero/d190.webp" data-focus="0.849,0" data-zoom="1.097" />
+          <source media="(min-aspect-ratio: 7/4)" srcset="assets/images/hero/d175.webp" data-focus="0.851,0" data-zoom="1.183" />
+          <source media="(min-aspect-ratio: 8/5)" srcset="assets/images/hero/d160.webp" data-focus="0.852,0" data-zoom="1.284" />
+          <source media="(min-aspect-ratio: 4/3)" srcset="assets/images/hero/d133.webp" data-focus="0.882,0" data-zoom="1.671" />
+          <source media="(min-aspect-ratio: 1/1)" srcset="assets/images/hero/d100.webp" data-focus="0.890,0" data-zoom="2.140" />
+          <img src="assets/images/hero/d75.webp" data-focus="0.948,0" data-zoom="2.200"
+               alt="Two women hold Cymbiotika Liposomal Glutathione and Liposomal Vitamin C pouches against a blue sky"
+               width="2419" height="3226" fetchpriority="high" />
+        </picture>
+      </figure>
+
+      <div class="hero__copy">
+        <div class="hero__meta">
+          <p class="tag">( Case study )</p>
+          <p class="hero__client">Cymbiotika <i>×</i> DOE Media</p>
+        </div>
+
+        <ul class="hero__badges" aria-label="Channels and services">
+          <li>TikTok Shop</li><li>Meta</li><li>Google &amp; Bing</li><li>Creative &amp; landing pages</li><li>Email &amp; lifecycle</li>
+        </ul>
+
+        <h1 class="hero__h"><span class="sr-only">Cymbiotika case study: </span>
+          <span class="ln"><span class="ln__in">Where others</span></span>
+          <span class="ln"><span class="ln__in">failed, <em>DOE</em></span></span>
+          <span class="ln"><span class="ln__in"><em>delivered.</em></span></span>
+        </h1>
+
+        <div class="hero__sub">
+          <p class="hero__lede">DOE Media bolsters Cymbiotika to a billion-dollar brand growth engine.</p>
+          <a class="btn" href="#results"><span>See the results</span><i aria-hidden="true">↓</i></a>
+        </div>
+
+        <dl class="hero__stats">
+          <div><dt>Q4 revenue<br />growth, YoY</dt><dd data-count="49">49%</dd></div>
+          <div><dt>Net subscriber<br />growth</dt><dd data-count="8">8X</dd></div>
+          <div><dt>Weekly TikTok<br />Shop GMV</dt><dd data-count="80">$80K+</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>49% <em>Q4 revenue growth</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 8X <em>net subscribers</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> $1K → $80K+ <em>weekly GMV</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 28K+ <em>orders</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 26K+ <em>new customers</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i></span>
+        <span>49% <em>Q4 revenue growth</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 8X <em>net subscribers</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> $1K → $80K+ <em>weekly GMV</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 28K+ <em>orders</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i> 26K+ <em>new customers</em> <i><svg class="ast" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></svg></i></span>
+      </div>
+    </div>
+
+    <!-- Placeholders so the nav anchors work; built in later phases -->
+    <!-- ===== 01 BRAND ===== -->
+    <section class="brand sec" id="brand">
+      <header class="sec__head wrap">
+        <p class="tag">( 01 )</p><p class="tag">The brand</p><p class="tag tag--r">Cymbiotika, San Diego</p>
+      </header>
+      <!-- slots: empty boxes the particle cloud (canvas#gl) positions itself on -->
+      <div class="slot slot--lipo" id="slotLipo" aria-hidden="true"></div>
+      <h2 class="statement wrap" data-fill>Cymbiotika was built on a simple but radical idea: people deserve supplements they can <em>actually trust.</em></h2>
+      <div class="brand__grid wrap">
+        <div class="slot slot--pouch" id="slotPouch" aria-hidden="true"></div>
+        <div class="brand__copy">
+          <p class="lead" data-rise>Clean ingredients. Clear labels. Formulas designed for real absorption.</p>
+          <p class="body" data-rise>One of the most science-forward wellness brands in the country, co-founded by Shahab Elmi, Durana Elmi, and Chervin Jafarieh, committed to making clean, effective, science-backed supplements consumers can actually trust.</p>
+          <ul class="facts" data-rise>
+            <li><span>01</span><b>Clean ingredients</b></li>
+            <li><span>02</span><b>Clear labels</b></li>
+            <li><span>03</span><b>Real absorption</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="challenge" class="placeholder">( 02 ) Challenge</section>
+    <section id="solution" class="placeholder">( 03 ) Solution</section>
+    <section id="results" class="placeholder">( 04 ) Results</section>
+    <section id="team" class="placeholder">( 05 ) Founders</section>
+    <section id="next" class="placeholder">( 06 ) Next</section>
+  </main>
+
+  <script src="js/pouch-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
